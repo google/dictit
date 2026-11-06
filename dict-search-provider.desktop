@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=DictIt
+Comment=Look up words using dict command
+Exec=dict
+Icon=accessories-dictionary-symbolic

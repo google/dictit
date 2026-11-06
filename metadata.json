@@ -1,0 +1,15 @@
+{
+  "uuid": "dictit@google.com",
+  "name": "DictIt",
+  "description": "Instant dictionary lookups in GNOME Shell overview search. Requires the 'dict' client and a local dictd server (apt install dict dictd dict-gcide dict-wn / dnf install dictd).",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "gettext-domain": "dictit",
+  "version": 13
+}
