@@ -7,6 +7,12 @@ A GNOME Shell extension that integrates dictionary lookups directly into the GNO
 - **Full Definition Modal**: Click or press Enter on any result to open a scrollable full-text modal window.
 - **Copy to Clipboard**: Quick Copy button inside the definition modal.
 
+## Screenshots
+
+![GNOME Shell overview search for "serendipity" showing a DictIt result with a short WordNet definition](docs/images/search-results.png)
+
+![DictIt full definition dialog for "serendipity" from WordNet with Copy and Close buttons](docs/images/definition-dialog.png)
+
 ## Dependencies
 
 This extension requires the `dict` command-line client and a local `dictd`
